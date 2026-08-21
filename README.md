@@ -41,7 +41,4 @@ No additional installation is required.
 - Add sound effects
 - Add high-score tracking
 - Add difficulty levels
-- Improve mobile responsiveness
-
-
-Your Name
+- Improve mobile responsiveness.
