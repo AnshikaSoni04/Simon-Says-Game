@@ -4,7 +4,7 @@ A simple Simon Says memory game built using HTML, CSS, and JavaScript.
 
 ## About the Game
 
-Simon Says is a memory game where the player has to remember and repeat a sequence of colors.
+Simon Says is a memory game where the player has to remember and repeat a sequence of colors. It is built with HTML, CSS and JavaScript
 
 ## Features
 
